@@ -3,10 +3,11 @@ p {
 }
 
 h1 {
-    color: pink;
+    color: #FF4EC1;
 }
 
 body {
+    font-family: Arial, sans-serif;
     text-align: center;
-    background-color: black;
+    background-color: #0B0810;
 }
