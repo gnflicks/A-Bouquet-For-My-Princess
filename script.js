@@ -209,4 +209,4 @@ drawBouquet();
 console.log(getAsciiChar(0, 0, 0));
 console.log(getAsciiChar(255, 255, 255));
 console.log(getAsciiChar(128, 128, 128));
-console.log(getAsciiChar(255, 78, 193));
+console.log(getAsciiChar(255, 78, 193));    
