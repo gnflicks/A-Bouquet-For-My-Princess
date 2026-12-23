@@ -1,23 +1,81 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #0B0810;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #0d080e;
+    color: #ffc2e2;
+
+    font-family: "Courier New", monospace;
+
+    padding: 16px;
+}
+
+.bouquet-container {
+    width: 100%;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    margin: 0;
 }
 
-canvas {
-    border: 1px solid white;
+#bouquet {
+    display: block;
+
+    max-width: 100%;
+
+    object-fit: contain;
+    flex-shrink: 0;
+
+    border: none;
+    background: transparent;
 }
 
-p { 
-    color: white;
+#message {
+    width: 100%;
+    max-width: 650px;
+
+    min-height: 64px;
+    margin-top: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: clamp(12px, 2.5vw, 18px);
+    font-weight: normal;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+
+    color: #ffc2e2;
+    text-align: center;
+
+    overflow-wrap: break-word;
+
+    text-shadow: 0 0 12px rgba(255, 133, 200, 0.35);
 }
 
-h1 {
-    color: #FF4EC1;
+@media (max-height: 450px) {
+    #message {
+        font-size: 12px;
+        line-height: 1.4;
+        margin-top: 6px;
+    }
 }
