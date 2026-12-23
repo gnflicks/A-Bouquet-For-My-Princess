@@ -1,19 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0B0810;
+}
+
+canvas {
+    border: 1px solid white;
+}
+
 p { 
     color: white;
 }
 
 h1 {
     color: #FF4EC1;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #0B0810;
 }
